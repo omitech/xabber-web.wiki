@@ -1,10 +1,10 @@
-h1. General information
+# General information
 
 Xabber for Webb - web XMPP client written in JavaScript. It is intended to be run in browser, and is a one page application. 
 
 Main repository is located at [https://github.com/redsolution/xabber-web](https://github.com/redsolution/xabber-web)
 
-h2. Installation and setup
+## Installation and setup
 
 1. Clone this repository.
 
@@ -45,17 +45,16 @@ Configuration example:
     </script>
 </code></pre>
 
-h2. Setting up developer environment
+## Setting up developer environment
 
-1. Install node.js and npm.
-
-2. Install dependencies:
+* Install node.js and npm.
+* Install dependencies:
 `make deps-install` - install
+
 `make deps-flush` - delete
 
-3. Launch development web-server:
+* Launch development web-server:
 `make httpserver`
 Web client would be accessible at [http://localhost:8000/<file_name>.html](http://localhost:8000/<file_name>.html) URL
-
-5. Build js/css for production (files dist/xabber.min.js and dist/xabber.min.css):
+* Build js/css for production (files dist/xabber.min.js and dist/xabber.min.css):
 `make minify`
