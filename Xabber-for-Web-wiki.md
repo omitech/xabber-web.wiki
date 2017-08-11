@@ -47,14 +47,15 @@ Configuration example:
 
 ## Setting up developer environment
 
-* Install node.js and npm.
-* Install dependencies:
+1. Install node.js and npm.
+2. Install dependencies:
+
 `make deps-install` - install
 
 `make deps-flush` - delete
 
-* Launch development web-server:
+3. Launch development web-server:
 `make httpserver`
 Web client would be accessible at [http://localhost:8000/<file_name>.html](http://localhost:8000/<file_name>.html) URL
-* Build js/css for production (files dist/xabber.min.js and dist/xabber.min.css):
+4. Build js/css for production (files dist/xabber.min.js and dist/xabber.min.css):
 `make minify`
