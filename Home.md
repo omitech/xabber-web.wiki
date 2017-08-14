@@ -1,6 +1,6 @@
 # General information
 
-Xabber for Webb - web XMPP client written in JavaScript. It is intended to be run in browser, and is a one page application. 
+Xabber for Web - web XMPP client written in JavaScript. It is intended to be run in browser, and is a one page application. 
 
 Main repository is located at [https://github.com/redsolution/xabber-web](https://github.com/redsolution/xabber-web)
 
