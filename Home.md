@@ -16,7 +16,7 @@ Xabber websocket server - альтернативный веб-сервер, вы
 
 Если вместо Xabber websocket server использовать BOSH conenction manager по умолчанию, Xabber web сможет работать максимум с одним XMPP сервером.
 
-Установка и настройка Xabber websocket server.
+1. Установка и настройка Xabber websocket server.
 
 You need GNU `make` and `git` in your PATH. Также в системе должен быть предустановлен erlang (для Ubuntu - erlang или esl-erlang).
 
@@ -27,7 +27,8 @@ $ git clone https://github.com/redsolution/xabber-websocket.git
 $ cd xabber-websocket
 $ make run
 
-Запуск websocket server
+2.Запуск websocket server
+
 If `make` is successful, archive `xabber_ws-NN.tar.gz` with an application  will be created
 in the `_rel/xabber_ws/` directory
 
