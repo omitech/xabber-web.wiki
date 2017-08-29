@@ -10,13 +10,13 @@ Repository of Xabber websocket server is located at [https://github.com/redsolut
 
 Прежде всего, требуется развернуть и настроить Xabber websocket server.
 
-Клиент Xabber web работает в браузере и использует протокол HTTP для взаимодействия с другими сервисами. Поэтому прямое взаимодействие клиента с XMPP сервером невозможно: необходимо наличие промежуточного звена, который будет выполнять роль прокси. Обычно в качестве этого звена используется BOSH Connection manager, который поддерживается основными XMPP серверами.
+Клиент Xabber web работает в браузере и использует протокол HTTP для взаимодействия с другими сервисами. Поэтому прямое взаимодействие клиента с XMPP сервером невозможно: необходимо наличие промежуточного звена, которое будет выполнять роль прокси. Обычно в качестве прокси используется BOSH Connection manager, поддерживаемый основными XMPP серверами.
 
 Xabber websocket server - альтернативный веб-сервер, выполняющий роль такого прокси. Он устанавливает TCP/IP соединения для взаимодействия с XMPP серверами, а с клиентами работает по HTTP.
 
 Если вместо Xabber websocket server использовать BOSH conenction manager по умолчанию, Xabber web сможет работать максимум с одним XMPP сервером.
 
-1. Установка и настройка Xabber websocket server.
+Установка и настройка Xabber websocket server.
 
 You need GNU `make` and `git` in your PATH. Также в системе должен быть предустановлен erlang (для Ubuntu - erlang или esl-erlang).
 
@@ -27,7 +27,7 @@ $ git clone https://github.com/redsolution/xabber-websocket.git
 $ cd xabber-websocket
 $ make run
 
-2. Запуск websocket server
+Запуск websocket server
 If `make` is successful, archive `xabber_ws-NN.tar.gz` with an application  will be created
 in the `_rel/xabber_ws/` directory
 
