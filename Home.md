@@ -4,7 +4,7 @@ Xabber for Web - web XMPP client written in JavaScript. It is intended to be run
 
 Main repository is located at [https://github.com/redsolution/xabber-web](https://github.com/redsolution/xabber-web)
 
-Repository of Xabber websocket server is located at [https://github.com/redsolution/xabber-websocket][https://github.com/redsolution/xabber-websocket]
+Repository of Xabber websocket server is located at [https://github.com/redsolution/xabber-websocket](https://github.com/redsolution/xabber-websocket)
 
 ## Что нужно для работы Xabber web?
 
@@ -12,7 +12,7 @@ Repository of Xabber websocket server is located at [https://github.com/redsolut
 
 Клиент Xabber web работает в браузере и использует протокол HTTP для взаимодействия с другими сервисами. Поэтому прямое взаимодействие клиента с XMPP сервером невозможно: необходимо наличие промежуточного звена, который будет выполнять роль прокси. Обычно в качестве этого звена используется BOSH Connection manager, который поддерживается основными XMPP серверами.
 
-Xabber websocket server - альтернативный веб-сервер, выполняющий роль такого прокси. Он устанавливает TCP/IP соединения для взаимодействия с XMPP серверами, а с Xabber web работает по HTTP.
+Xabber websocket server - альтернативный веб-сервер, выполняющий роль такого прокси. Он устанавливает TCP/IP соединения для взаимодействия с XMPP серверами, а с клиентами работает по HTTP.
 
 Если вместо Xabber websocket server использовать BOSH conenction manager по умолчанию, Xabber web сможет работать максимум с одним XMPP сервером.
 
