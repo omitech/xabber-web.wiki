@@ -42,7 +42,7 @@ Connection URL for web applications like Xabber web: `ws://yourserver:8080/webso
 
 ##Установка и настройка Xabber web
 
-1. Clone this repository.
+1. Clone main repository.
 
 ```bash
 git clone https://github.com/redsolution/xabber-web
