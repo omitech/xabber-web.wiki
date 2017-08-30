@@ -40,7 +40,7 @@ bin/xabber_ws start
 
 Connection URL for web applications like Xabber web: `ws://yourserver:8080/websocket`
 
-## Установка и настройка Xabber web
+## Установка и настройка Xabber web for production.
 
 1. Clone main repository.
 
@@ -49,7 +49,7 @@ git clone https://github.com/redsolution/xabber-web
 cd xabber-web
 ```
 
-2. Create index.html (or choose any other *.html name) file in target directory, configure client parameters. Repository provides sample HTML files: [example_index.html](https://github.com/redsolution/xabber-web/blob/master/example_index.html) for production and [example_dev.html](https://github.com/redsolution/xabber-web/blob/master/example_dev.html) for development.
+2. Create index.html (or choose any other *.html name) file in target directory, configure client parameters. Use [this](https://github.com/redsolution/xabber-web/blob/master/example_index.html) template file.
 
 Configuration parameters are to be provided as arguments to `xabber.configure()` function.
 
@@ -98,7 +98,7 @@ Configuration example:
 
 `make deps-flush` - delete
 
-3. Create *.html file and configure it as described above. Use template example_dev.html.
+3. Create dev.html (or any *.html) file and configure it as described above. Use [this](https://github.com/redsolution/xabber-web/blob/master/example_dev.html) template file.
 4. Launch development web-server:
 `make httpserver`
 Web client would be accessible at [http://localhost:8000/<file_name>.html](http://localhost:8000/<file_name>.html) URL
