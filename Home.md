@@ -8,13 +8,9 @@ Repository of Xabber websocket server is located at [https://github.com/redsolut
 
 ## Что нужно для работы Xabber web?
 
-Прежде всего, требуется развернуть и настроить Xabber websocket server.
+Клиент Xabber web работает в браузере и использует протокол HTTP для взаимодействия с другими сервисами. Поэтому прямое взаимодействие клиента с XMPP сервером невозможно: необходимо наличие промежуточного звена. В качестве него можно использовать BOSH Connection manager, встроенный в большинство XMPP серверов. Но в этом случае Xabber web сможет работать только с данным XMPP сервером.
 
-Клиент Xabber web работает в браузере и использует протокол HTTP для взаимодействия с другими сервисами. Поэтому прямое взаимодействие клиента с XMPP сервером невозможно: необходимо наличие промежуточного звена, которое будет выполнять роль прокси. Обычно в качестве прокси используется BOSH Connection manager, поддерживаемый основными XMPP серверами.
-
-Xabber websocket server - альтернативный веб-сервер, выполняющий роль такого прокси. Он устанавливает TCP/IP соединения для взаимодействия с XMPP серверами, а с клиентами работает по HTTP.
-
-Если вместо Xabber websocket server использовать BOSH conenction manager по умолчанию, Xabber web сможет работать максимум с одним XMPP сервером.
+Мы предлагаем установить Xabber websocket server - standalone веб-сервер,  позволяющий веб-клиенту устанавливать соеденение с любым XMPP сервером.
 
 1. Установка и настройка Xabber websocket server
 
@@ -22,10 +18,11 @@ You need GNU `make` and `git` in your PATH. Также в системе дол�
 
 To build and run the app, use the following command:
 
-[source,bash]
-$ git clone https://github.com/redsolution/xabber-websocket.git
-$ cd xabber-websocket
-$ make run
+```bash
+git clone https://github.com/redsolution/xabber-websocket.git
+cd xabber-websocket
+make run
+```
 
 2. Запуск websocket server
 
@@ -34,20 +31,23 @@ in the `_rel/xabber_ws/` directory
 
 Copy the archive to your server and use the following command:
 
-[source,bash]
-$ mkdir xabber_ws
-$ tar -xvf xabber_ws-NN.tar.gz -C xabber_ws
-$ cd xabber_ws
-$ bin/xabber_ws start
+```bash
+mkdir xabber_ws
+tar -xvf xabber_ws-NN.tar.gz -C xabber_ws
+cd xabber_ws
+bin/xabber_ws start
+```
 
-URL of HTTP server for web-applications like Xabber web: `ws://yourserver:8080/websocket`
+Connection URL for web applications like Xabber web: `ws://yourserver:8080/websocket`
 
-##Установка и настройка Xabber web.
+##Установка и настройка Xabber web
 
 1. Clone this repository.
-[source,bash]
-$ git clone https://github.com/redsolution/xabber-web
-$ cd xabber-web
+
+```bash
+git clone https://github.com/redsolution/xabber-web
+cd xabber-web
+```
 
 2. Create index.html (or choose any other *.html name) file in target directory, configure client parameters. Repository provides sample HTML files: [example_index.html](https://github.com/redsolution/xabber-web/blob/master/example_index.html) for production and [example_dev.html](https://github.com/redsolution/xabber-web/blob/master/example_dev.html) for development.
 
@@ -86,7 +86,8 @@ Configuration example:
     </script>
 </code></pre>
 
-3. Запустите веб-сервер.
+3. Для продакшена запустите любой веб-сервер, настройте его так, чтобы каталог с Xabber Web отдавался статикой.
+
 
 ## Setting up developer environment
 
