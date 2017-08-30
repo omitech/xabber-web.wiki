@@ -6,13 +6,13 @@ Main repository is located at [https://github.com/redsolution/xabber-web](https:
 
 Repository of Xabber websocket server is located at [https://github.com/redsolution/xabber-websocket](https://github.com/redsolution/xabber-websocket)
 
-## Что нужно для работы Xabber web?
+## Requirements
 
-Клиент Xabber web работает в браузере и взаимодействует с другими сервисами только по протоколу HTTP. Поэтому прямое взаимодействие клиента с XMPP сервером невозможно: необходимо наличие промежуточного звена. В качестве него можно использовать BOSH Connection manager, встроенный в большинство XMPP серверов. Но в этом случае Xabber web сможет работать только с данным XMPP сервером.
+Xabber for Web works in a browser and can interact with other services only with XMPP protocol. Because of this client requires a proxy service. Xabber for Web can work with BOSH Connection manager included with most XMPP servers. However, in this case Xabber for Web won't be able to work with other XMPP servers.
 
-Мы предлагаем использовать Xabber websocket server - standalone веб-сервер,  позволяющий веб-клиенту устанавливать соеденение с любым XMPP сервером.
+To circumvent this constraint we've developed [Xabber Websocket Server](https://github.com/redsolution/xabber-websocket) - standalone web-server that allows web client to establish connection with any XMPP server. 
 
-1. Установка и настройка Xabber websocket server
+1. Install and setup Xabber Websocket server
 
 You need GNU `make` and `git` in your PATH. Также в системе должен быть предустановлен erlang (для Ubuntu - erlang или esl-erlang).
 
@@ -24,7 +24,7 @@ cd xabber-websocket
 make run
 ```
 
-2. Запуск websocket server
+2. Run Xabber Websocket Server
 
 If `make` is successful, archive `xabber_ws-NN.tar.gz` with an application  will be created
 in the `_rel/xabber_ws/` directory
