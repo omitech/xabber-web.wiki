@@ -98,6 +98,8 @@ Configuration example:
 
 `make deps-flush` - delete
 
+Probably you will need run `sudo ln -s /usr/bin/nodejs /usr/bin/node`
+
 3. Create dev.html (or any *.html) file and configure it as described above. Use [this](https://github.com/redsolution/xabber-web/blob/master/example_dev.html) template file.
 4. Launch development web-server:
 `make httpserver`
