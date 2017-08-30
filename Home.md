@@ -12,7 +12,7 @@ Xabber for Web works in a browser and can interact with other services only with
 
 To circumvent this constraint we've developed [Xabber Websocket Server](https://github.com/redsolution/xabber-websocket) - standalone web-server that allows web client to establish connection with any XMPP server. 
 
-1. Install and setup Xabber Websocket server
+### 1. Install and setup Xabber Websocket server
 
 You need GNU `make` and `git` in your PATH. Также в системе должен быть предустановлен erlang (для Ubuntu - erlang или esl-erlang).
 
@@ -24,7 +24,7 @@ cd xabber-websocket
 make run
 ```
 
-2. Run Xabber Websocket Server
+### 2. Run Xabber Websocket Server
 
 If `make` is successful, archive `xabber_ws-NN.tar.gz` with an application  will be created
 in the `_rel/xabber_ws/` directory
@@ -40,16 +40,18 @@ bin/xabber_ws start
 
 Connection URL for web applications like Xabber web: `ws://yourserver:8080/websocket`
 
-## Установка и настройка Xabber web for production.
+## Install and setup Xabber for Web
 
-1. Clone main repository.
+### 1. Clone main repository
 
 ```bash
 git clone https://github.com/redsolution/xabber-web
 cd xabber-web
 ```
 
-2. Create index.html (or choose any other *.html name) file in target directory, configure client parameters. Use [this](https://github.com/redsolution/xabber-web/blob/master/example_index.html) template file.
+### 2. Configure client 
+
+Create index.html (or choose any other *.html name) file in target directory, configure client parameters. Use [this](https://github.com/redsolution/xabber-web/blob/master/example_index.html) template file.
 
 Configuration parameters are to be provided as arguments to `xabber.configure()` function.
 
@@ -86,8 +88,9 @@ Configuration example:
     </script>
 </code></pre>
 
-3. Запустите любой веб-сервер для отдачи статикой текущего каталога.
+### 3. Run web server
 
+Run any web-server to server static content from that catalogue. 
 
 ## Setting up developer environment
 
