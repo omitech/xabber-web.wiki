@@ -86,7 +86,7 @@ Configuration example:
     </script>
 </code></pre>
 
-3. Запустите любой веб-сервер для отдачи статикой каталога с Xabber Web.
+3. Запустите любой веб-сервер для отдачи статикой текущего каталога.
 
 
 ## Setting up developer environment
