@@ -40,7 +40,7 @@ bin/xabber_ws start
 
 Connection URL for web applications like Xabber web: `ws://yourserver:8080/websocket`
 
-##Установка и настройка Xabber web
+## Установка и настройка Xabber web
 
 1. Clone main repository.
 
@@ -98,8 +98,9 @@ Configuration example:
 
 `make deps-flush` - delete
 
-3. Launch development web-server:
+3. Create *.html file and configure it as described above. Use template example_dev.html.
+4. Launch development web-server:
 `make httpserver`
 Web client would be accessible at [http://localhost:8000/<file_name>.html](http://localhost:8000/<file_name>.html) URL
-4. Build js/css for production (files dist/xabber.min.js and dist/xabber.min.css):
-`make minify`
+
+To build js/css for production (files dist/xabber.min.js and dist/xabber.min.css) run `make minify`
