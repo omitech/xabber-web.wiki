@@ -8,7 +8,7 @@ Repository of Xabber websocket server is located at [https://github.com/redsolut
 
 ## Requirements
 
-Xabber for Web works in a browser and can interact with other services only with XMPP protocol. Because of this client requires a proxy service. Xabber for Web can work with BOSH Connection manager included with most XMPP servers. However, in this case Xabber for Web won't be able to work with other XMPP servers.
+Xabber for Web works in a browser and can interact with other services only with HTTP protocol. Because of this client requires a proxy service. Xabber for Web can work with BOSH Connection manager included with most XMPP servers. However, in this case Xabber for Web won't be able to work with other XMPP servers.
 
 To circumvent this constraint we've developed [Xabber Websocket Server](https://github.com/redsolution/xabber-websocket) - standalone web-server that allows web client to establish connection with any XMPP server. 
 
@@ -90,7 +90,7 @@ Configuration example:
 
 ### 3. Run web server
 
-Run any web-server to server static content from that catalogue. 
+Run any web-server to serve static content from that catalogue. 
 
 ## Setting up developer environment
 
