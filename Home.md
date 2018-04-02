@@ -76,7 +76,7 @@ Configuration example:
     <script>
         require(["xabber"], function (xabber) {
             xabber.configure({
-                CONNECTION_URL: 'ws://web.xabber.com/websocket',
+                CONNECTION_URL: 'wss://web.xabber.com/websocket',
                 LOG_LEVEL: 'WARN',
                 DEBUG: true,
                 XABBER_ACCOUNT_URL: 'http://localhost:9000/account',
