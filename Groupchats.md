@@ -1,0 +1,1 @@
+This is how you can use advanced Xabber Group Chats right now
