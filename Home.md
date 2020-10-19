@@ -69,8 +69,7 @@ Configuration parameters are to be provided as arguments to `xabber.configure()`
 * **DEFAULT_LOGIN_SCREEN** - 'xabber' or 'xmpp', which auth type would be displayed first on welcome screen. Default value is 'xabber'.
 * **STORAGE_NAME_ENDING** - used only for development. String value that allows running several tabs with web client in one browser. Every tab would have independent localStorage database. Value must be unique. Default value is empty string. 
 * **TURN_SERVERS_LIST** - [{url: 'url', credential: 'credential', username: 'username'}], list of TURN servers used for connecting a WebRTC session. Default value is [{url: 'turn:numb.viagenie.ca', credential: 'muazkh', username: 'webrtc@live.com'}, {urls: 'turn:192.158.29.39:3478?transport=udp', credential: 'JZEOEt2V3Qb0y27GRntt2u2PAYA=', username: '28224511:1379330808'}, {urls: 'turn:192.158.29.39:3478?transport=tcp', credential: 'JZEOEt2V3Qb0y27GRntt2u2PAYA=', username: '28224511:1379330808'}].
-* **DISABLE_LOOKUP_WS** - true/false. If set to true, it disable to discovery information using host-meta documents,
-and clients doesn't use such information to determine the WebSocket endpoint for a server (more:[RFC: Discovering the WebSocket Connection Method](https://tools.ietf.org/html/rfc7395#section-4)). Default value is false. 
+* **DISABLE_LOOKUP_WS** - true/false. If set to true, it disabled WebSocket endpoint detection for a server using host metadata (see [RFC: Discovering the WebSocket Connection Method](https://tools.ietf.org/html/rfc7395#section-4)). Default value is false. 
 * **REGISTER_XMPP_ACCOUNT** - URL for XMPP account registration. Default value is 'https://www.xabber.com/account/auth/signup/'
 
 The only required parameter is **CONNECTION_URL**.
