@@ -14,7 +14,7 @@ To circumvent this constraint we've developed [Xabber Websocket Server](https://
 
 ### 1. Install and setup Xabber Websocket server
 
-You need GNU `make` and `git` in your PATH. Также в системе должен быть предустановлен erlang (для Ubuntu - erlang или esl-erlang).
+You need GNU `make` and `git` in your PATH. Also you should install erlang package (or esl-erlang), maybe different for your system.
 
 To build and run the app, use the following command:
 
