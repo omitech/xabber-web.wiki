@@ -71,12 +71,12 @@ Configuration parameters are to be provided as arguments to `xabber.configure()`
 * **TURN_SERVERS_LIST** - [{url: 'url', credential: 'credential', username: 'username'}], list of TURN servers used for connecting a WebRTC session. Default value is [{url: 'turn:numb.viagenie.ca', credential: 'muazkh', username: 'webrtc@live.com'}, {urls: 'turn:192.158.29.39:3478?transport=udp', credential: 'JZEOEt2V3Qb0y27GRntt2u2PAYA=', username: '28224511:1379330808'}, {urls: 'turn:192.158.29.39:3478?transport=tcp', credential: 'JZEOEt2V3Qb0y27GRntt2u2PAYA=', username: '28224511:1379330808'}].
 * **DISABLE_LOOKUP_WS** - true/false. Disable WebSocket endpoint detection for a server using host metadata (see [RFC: Discovering the WebSocket Connection Method](https://tools.ietf.org/html/rfc7395#section-4)). Default value is false. 
 * **REGISTER_XMPP_ACCOUNT** - URL for XMPP account registration. Default value is 'https://www.xabber.com/account/auth/signup/'
-* **MAIN_COLOR** - main client color. It will apply to some buttons, hovering icons and etc. Default value is 'red'
+* **MAIN_COLOR** - main client color. It will apply to some buttons, hovering icons and etc. The value must be one of ["red", "green", "blue", "deep-purple", "orange", "lime", "pink", "purple", "indigo", "light-blue", "cyan", "teal", "light-green", "amber", "deep-orange", "brown", "blue-grey"]. Default value is 'red'
 * **CLIENT_NAME** - "Xabber for Web". Full client name which used in some texts.
 * **SHORT_CLIENT_NAME** - "Xabber". Short client name which used in some texts.
 * **CLIENT_LOGO** - URL of client logo wich used on login screen, main settings screen, about screen. Default is 'images/xabber-logo-96.png'
 * **TOOLBAR_LOGO** - URL of client logo wich used in toolbar after login. Default is 'images/xabber-logo.png'
-* **CONNECT_XABBER_ACCOUNT** - true/false. Enable connecting to Xabber account and rendering Xabber account interface. Default is true
+* **ENABLE_XABBER_ACCOUNT** - true/false. Enable connecting to Xabber account and rendering Xabber account interface. Default is true
 * **SCREEN_ABOUT** - true/false. If set to true, screen "About" would be rendered. Default is true
 
 The only required parameter is **CONNECTION_URL**.
