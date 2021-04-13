@@ -69,15 +69,17 @@ Configuration parameters are to be provided as arguments to `xabber.configure()`
 * **DEFAULT_LOGIN_SCREEN** - 'xabber' or 'xmpp', which auth type would be displayed first on welcome screen. Default value is 'xabber'.
 * **STORAGE_NAME_ENDING** - used only for development. String value that allows running several tabs with web client in one browser. Every tab would have independent localStorage database. Value must be unique. Default value is empty string. 
 * **TURN_SERVERS_LIST** - [{url: 'url', credential: 'credential', username: 'username'}], list of TURN servers used for connecting a WebRTC session. Default value is [{url: 'turn:numb.viagenie.ca', credential: 'muazkh', username: 'webrtc@live.com'}, {urls: 'turn:192.158.29.39:3478?transport=udp', credential: 'JZEOEt2V3Qb0y27GRntt2u2PAYA=', username: '28224511:1379330808'}, {urls: 'turn:192.158.29.39:3478?transport=tcp', credential: 'JZEOEt2V3Qb0y27GRntt2u2PAYA=', username: '28224511:1379330808'}].
-* **DISABLE_LOOKUP_WS** - true/false. Disable WebSocket endpoint detection for a server using host metadata (see [RFC: Discovering the WebSocket Connection Method](https://tools.ietf.org/html/rfc7395#section-4)). Default value is false. 
-* **REGISTER_XMPP_ACCOUNT** - URL for XMPP account registration. Default value is 'https://www.xabber.com/account/auth/signup/'
-* **MAIN_COLOR** - main client color. It will apply to some buttons, hovering icons and etc. The value must be one of ["red", "green", "blue", "deep-purple", "orange", "lime", "pink", "purple", "indigo", "light-blue", "cyan", "teal", "light-green", "amber", "deep-orange", "brown", "blue-grey"]. Default value is 'red'
+* **DISABLE_LOOKUP_WS** - true/false. Disable WebSocket endpoint detection for a server using host metadata (see [RFC: Discovering the WebSocket Connection Method](https://tools.ietf.org/html/rfc7395#section-4)). Default value is false.
+* **REGISTER_XMPP_ACCOUNT** - true/false. Enable XMPP account registration in login screen. Default value is true.
+* **REGISTER_XMPP_ACCOUNT_URL** - URL for XMPP account registration. Default value is 'https://www.xabber.com/account/auth/signup/'
+* **REGISTER_XMPP_ACCOUNT_TEXT** - text for button of XMPP account registration. Default value is "register XMPP account".
+* **MAIN_COLOR** - main client color. It will apply to some buttons, hovering icons and etc. The value must be one of ["red", "green", "blue", "deep-purple", "orange", "lime", "pink", "purple", "indigo", "light-blue", "cyan", "teal", "light-green", "amber", "deep-orange", "brown", "blue-grey"]. Default value is 'red'.
 * **CLIENT_NAME** - "Xabber for Web". Full client name which used in some texts.
 * **SHORT_CLIENT_NAME** - "Xabber". Short client name which used in some texts.
 * **CLIENT_LOGO** - URL of client logo wich used on login screen, main settings screen, about screen. Default is 'images/xabber-logo-96.png'
-* **TOOLBAR_LOGO** - URL of client logo wich used in toolbar after login. Default is 'images/xabber-logo.png'
-* **ENABLE_XABBER_ACCOUNT** - true/false. Enable connecting to Xabber account and rendering Xabber account interface. Default is true
-* **SCREEN_ABOUT** - true/false. If set to true, screen "About" would be rendered. Default is true
+* **TOOLBAR_LOGO** - URL of client logo wich used in toolbar after login. Default is 'images/xabber-logo.png'.
+* **ENABLE_XABBER_ACCOUNT** - true/false. Enable connecting to Xabber account and rendering Xabber account interface. Default is true.
+* **SCREEN_ABOUT** - true/false. If set to true, screen "About" would be rendered. Default is true.
 
 The only required parameter is **CONNECTION_URL**.
 
