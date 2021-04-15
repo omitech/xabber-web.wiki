@@ -120,7 +120,7 @@ Probably you will need run `sudo ln -s /usr/bin/nodejs /usr/bin/node` before.
 `make httpserver`
 Web client would be accessible at [http://localhost:8000/<file_name>.html](http://localhost:8000/<file_name>.html) URL
 
-To download translations run 'node translations/loadTranslations.js "&lt;crowdin personal access token&gt;" ' (you must generate the personal access token by going to [Crowdin](https://crowdin.com/) Account Settings > API & SSO > New Token).
-To build translations (convert it from xml to JSON) run 'node translations/convertTranslations.js'
+To download translations run `node translations/loadTranslations.js "&lt;crowdin personal access token&gt;"` (you must generate the personal access token by going to [Crowdin](https://crowdin.com/) Account Settings > API & SSO > New Token).
+To build translations (convert it from xml to JSON) run `node translations/convertTranslations.js`
 
 To build js/css for production (files dist/xabber.min.js and dist/xabber.min.css) run `make minify`
